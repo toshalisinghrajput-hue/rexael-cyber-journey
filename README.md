@@ -1,8 +1,9 @@
 # Rexael's Cyber Journey
-Rexael's journey into cybersecurity through labs, projects, and continuous learning.
+Rexael's journey into cybersecurity through labs, projects, and continuous learning. 
 ## About Me
 MCA student passionate about cybersecurity, blue teaming, and SOC operations. 
 This repository documents my learning, projects, notes, and progress as I work toward a career in cybersecurity.
+> Note: Please find my TryHackMe Profile [here](https://tryhackme.com/p/Rexael.exe).
 ## Completed Learning Paths (THM)
 ☑ Pre Security | 
 ☑ Cyber Security 101 | 
